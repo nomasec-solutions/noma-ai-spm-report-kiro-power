@@ -1,0 +1,5 @@
+f1fec4d7df69dbbb92792c7c502edeb0273d2610cd7f139b3b069fc88df41328  dist/noma-ai-spm-report-power.zip
+7def4b3e14e9bcb9dd9e55e96be52b0dbdd7a3da6050aafbc4acfaf5a827cda7  docs/Noma-AI-SPM-Official-Kiro-Power-Candidate-Overview.docx
+a02d04a20bac7a90a6389633ce561ef28960d72e5a6db281566c5bb129a79ca7  docs/Noma-AI-SPM-Official-Kiro-Power-Candidate-Overview.pdf
+f400cba1e370f545b4a3080e5352ec4ca89107eef753831b2e85962c339ad1d1  examples/Noma-AI-SPM-Sample-Report.docx
+172fee18ca97c47aaf19a7f285229c80ecb015542a869b0799d452223e5dcaf6  examples/Noma-AI-SPM-Sample-Report.pdf

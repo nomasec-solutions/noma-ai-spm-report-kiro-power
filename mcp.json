@@ -1,0 +1,9 @@
+{
+  "mcpServers": {
+    "noma": {
+      "url": "https://mcp.noma.security/mcp",
+      "disabled": false,
+      "autoApprove": []
+    }
+  }
+}
